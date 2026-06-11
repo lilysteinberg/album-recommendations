@@ -1,0 +1,21 @@
+# Credentials — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Runtime output
+backend/traces/
+
+# OS
+.DS_Store
+Thumbs.db
