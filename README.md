@@ -4,8 +4,6 @@ A music discovery web app that takes an album you love and recommends three you 
 
 Built with a 5-agent sequential pipeline using [Strands](https://strandsagents.com/) on AWS Bedrock, the Spotify Web API, and a mid-century modern vinyl-inspired frontend.
 
-![Screenshot placeholder](https://via.placeholder.com/800x400?text=What+Should+I+Listen+to+Next%3F)
-
 ## How it works
 
 1. **Input Agent** (Haiku) — resolves your album input to a canonical Spotify ID, handling typos
